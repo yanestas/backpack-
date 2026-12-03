@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["SNS", "L L", "LLL"],
+  "key": {
+    "S": "minecraft:string",
+    "N": "minecraft:iron_nugget",
+    "L": "minecraft:leather"
+  },
+  "result": { "id": "survivalpack:backpack", "count": 1 }
+}
