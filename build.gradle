@@ -10,6 +10,17 @@ base {
     archivesName = "survivalpack"
 }
 
+loom {
+    splitEnvironmentSourceSets()
+
+    mods {
+        "survivalpack" {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+}
+
 repositories {
     maven { url = 'https://maven.fabricmc.net/' }
     mavenCentral()
